@@ -1,8 +1,17 @@
+# The hub (mphd) and the command line (mph), for a machine without the Mac
+# app: a server, a second Mac. Built from the tagged source.
+#
+#   brew trust --tap shohei81/tap
+#   brew install shohei81/tap/miniphant
+#   brew services start miniphant
+#
+# The release workflow fills in `url` and `sha256` for the tag and attaches
+# the result to the release, to be copied into the tap (docs/packaging.md).
 class Miniphant < Formula
   desc "Hub and command-line client for Miniphant bots and coding sessions"
   homepage "https://github.com/shohei81/miniphant"
-  url "https://github.com/shohei81/miniphant/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "f6c71ffa9e3ca0519d3b3cc4901f28d9ecce220803add44bd837a7886a347b17"
+  url "https://github.com/shohei81/miniphant/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "76efd15d0654448d4a7f4e3ba43dfa46fb6d538336224188afdae8157d2c55a6"
   license "Apache-2.0"
   head "https://github.com/shohei81/miniphant.git", branch: "main"
 
