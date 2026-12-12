@@ -10,8 +10,8 @@
 class Miniphant < Formula
   desc "Hub and command-line client for Miniphant bots and coding sessions"
   homepage "https://github.com/shohei81/miniphant"
-  url "https://github.com/shohei81/miniphant/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "76efd15d0654448d4a7f4e3ba43dfa46fb6d538336224188afdae8157d2c55a6"
+  url "https://github.com/shohei81/miniphant/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "e1e03a3cb432269d822603870bc09be5284ad31840150d17e34827ba9118e530"
   license "Apache-2.0"
   head "https://github.com/shohei81/miniphant.git", branch: "main"
 
