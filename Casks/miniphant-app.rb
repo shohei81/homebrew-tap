@@ -3,12 +3,12 @@
 #   brew trust --tap shohei81/tap
 #   brew install --cask shohei81/tap/miniphant-app
 #
-# Each release fills in `version` and `sha256` (the disk image's, from the
-# release's SHA256SUMS) and copies this into the tap as
-# Casks/miniphant-app.rb (docs/packaging.md).
+# packaging/homebrew/fill.sh fills in `version` and `sha256` (the disk
+# image's) for each release, and the result is copied into the tap as
+# Casks/miniphant-app.rb (docs/releasing.md).
 cask "miniphant-app" do
-  version "0.1.2"
-  sha256 "84ca73ac01d2ed939f33ad40f8397d87ce3743b43a6b20a00f510810486bc4bf"
+  version "0.1.3"
+  sha256 "b61c9832f708b61e47b6c14bcfe179f0e64d3c90242c3d6d59d10946ada65012"
 
   url "https://github.com/shohei81/miniphant/releases/download/v#{version}/Miniphant-#{version}.dmg"
   name "Miniphant"
