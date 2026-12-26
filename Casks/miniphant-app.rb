@@ -7,12 +7,12 @@
 # image's) for each release, and the result is copied into the tap as
 # Casks/miniphant-app.rb (docs/releasing.md).
 cask "miniphant-app" do
-  version "0.1.6"
-  sha256 "b49a0a4f6536f9452bf803978eb355350bb0805c5767ad4af13ba766734971e7"
+  version "0.1.7"
+  sha256 "36c2b5c65bbfb746f8e57b4bffc18275fccdd4394d10ce6a224475106ca9af8b"
 
   url "https://github.com/shohei81/miniphant/releases/download/v#{version}/Miniphant-#{version}.dmg"
   name "Miniphant"
-  desc "Bots and coding sessions on your own machines, from a Mac or a phone"
+  desc "Keyboard-first environment for coding agents on your own machines"
   homepage "https://shohei81.github.io/miniphant/"
 
   depends_on arch: :arm64
@@ -33,7 +33,9 @@ cask "miniphant-app" do
     open it the first time. Open it once, then choose Open Anyway next to
     Miniphant in System Settings › Privacy & Security, and confirm.
 
-    Your bots and their conversations stay in ~/.mphant when the app is
-    removed, even with --zap.
+    Sessions go on in the background when the app is removed. End them
+    first, with Uninstall in the app's Settings or, in a terminal:
+      ~/Library/Application\\ Support/dev.miniphant.app/bin/mphd terminals stop
+    What the hub keeps, in ~/.mphant, stays, even with --zap.
   EOS
 end
