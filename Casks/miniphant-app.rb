@@ -7,8 +7,8 @@
 # image's) for each release, and the result is copied into the tap as
 # Casks/miniphant-app.rb (docs/releasing.md).
 cask "miniphant-app" do
-  version "0.1.7"
-  sha256 "36c2b5c65bbfb746f8e57b4bffc18275fccdd4394d10ce6a224475106ca9af8b"
+  version "0.1.8"
+  sha256 "2863f28ac0c10a224f79eb9d371280cda6f1501bc8688fd711f6846bef3bfeaa"
 
   url "https://github.com/shohei81/miniphant/releases/download/v#{version}/Miniphant-#{version}.dmg"
   name "Miniphant"
@@ -34,7 +34,8 @@ cask "miniphant-app" do
     Miniphant in System Settings › Privacy & Security, and confirm.
 
     Sessions go on in the background when the app is removed. End them
-    first, with Uninstall in the app's Settings or, in a terminal:
+    first, by turning off Run agents on this Mac in the app's Settings ›
+    Devices or, in a terminal:
       ~/Library/Application\\ Support/dev.miniphant.app/bin/mphd terminals stop
     What the hub keeps, in ~/.mphant, stays, even with --zap.
   EOS
