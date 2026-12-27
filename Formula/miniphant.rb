@@ -12,8 +12,8 @@
 class Miniphant < Formula
   desc "Hub and command-line client for coding agents on your own machines"
   homepage "https://github.com/shohei81/miniphant"
-  url "https://github.com/shohei81/miniphant/releases/download/v0.1.11/miniphant-0.1.11.tar.gz"
-  sha256 "88c1743f086cc91501c2a3c748b5b8cf885c9e483cc0c0fb6eb9dda500a19602"
+  url "https://github.com/shohei81/miniphant/releases/download/v0.1.12/miniphant-0.1.12.tar.gz"
+  sha256 "bdd7b4fbfb455566e5bf8448857dc7735b9ab228541593a1d5ca534d0bfa2068"
   license "Apache-2.0"
   head "https://github.com/shohei81/miniphant.git", branch: "main"
 
