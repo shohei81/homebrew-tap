@@ -7,8 +7,8 @@
 # image's) for each release, and the result is copied into the tap as
 # Casks/miniphant-app.rb (docs/releasing.md).
 cask "miniphant-app" do
-  version "0.1.18"
-  sha256 "3b4df7e87d47505d14ae644d13b9a4b7eb4132293c69609276ad78426758fc47"
+  version "0.1.19"
+  sha256 "cfeb7451882982c1051413b2da7ab411a4e37bab9a20994cc096d07d6f369ee2"
 
   url "https://github.com/shohei81/miniphant/releases/download/v#{version}/Miniphant-#{version}.dmg"
   name "Miniphant"
@@ -20,12 +20,19 @@ cask "miniphant-app" do
 
   app "Miniphant.app"
 
-  zap launchctl: "dev.miniphant.app.hub",
+  # Up to 0.1.18 the app was dev.miniphant.app.
+  zap launchctl: ["dev.miniphant.Miniphant.hub", "dev.miniphant.app.hub"],
       trash:     [
         "~/Library/Application Support/dev.miniphant.app",
+        "~/Library/Application Support/dev.miniphant.Miniphant",
+        "~/Library/Caches/dev.miniphant.Miniphant",
+        "~/Library/HTTPStorages/dev.miniphant.Miniphant",
         "~/Library/LaunchAgents/dev.miniphant.app.hub.plist",
+        "~/Library/LaunchAgents/dev.miniphant.Miniphant.hub.plist",
         "~/Library/Logs/dev.miniphant.app",
+        "~/Library/Logs/dev.miniphant.Miniphant",
         "~/Library/Preferences/dev.miniphant.app.plist",
+        "~/Library/Preferences/dev.miniphant.Miniphant.plist",
       ]
 
   caveats <<~EOS
@@ -36,7 +43,7 @@ cask "miniphant-app" do
     Sessions go on in the background when the app is removed. End them
     first, by turning off Run agents on this Mac in the app's Settings ›
     Devices or, in a terminal:
-      ~/Library/Application\\ Support/dev.miniphant.app/bin/mphd terminals stop
+      ~/Library/Application\\ Support/dev.miniphant.Miniphant/bin/mphd terminals stop
     What the hub keeps, in ~/.mphant, stays, even with --zap.
   EOS
 end
