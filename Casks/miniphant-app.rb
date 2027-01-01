@@ -7,8 +7,8 @@
 # image's) for each release, and the result is copied into the tap as
 # Casks/miniphant-app.rb (docs/releasing.md).
 cask "miniphant-app" do
-  version "0.1.19"
-  sha256 "cfeb7451882982c1051413b2da7ab411a4e37bab9a20994cc096d07d6f369ee2"
+  version "0.1.20"
+  sha256 "80a1681183d0b6c35df5d05ed5e236b02e2b37c9e051cda5074561451d881a37"
 
   url "https://github.com/shohei81/miniphant/releases/download/v#{version}/Miniphant-#{version}.dmg"
   name "Miniphant"
